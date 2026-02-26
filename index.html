@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>Job Application Tracker</h1>
+  <div class="dashboard">
+    <div class="dash-card">
+      <h3 id="allCount">8</h3>
+      <p>Total Jobs</p>
+    </div>
+
+    <div class="dash-card interview">
+      <h3 id="interviewCount">0</h3>
+      <p>Interview</p>
+    </div>
+    <div class="dash-card rejected">
+      <h3 id="rejectedCount">0</h3>
+      <p>Rejected</p>
+    </div>
+  </div>
+</header>
+
+
+<section class="jobs-section">
+  <div class="section-header">
+    <h2>Available Jobs</h2>
+    <span id="tabCount">8 Jobs</span>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="all">All</button>
+    <button class="tab" data-tab="interview">Interview</button>
+    <button class="tab" data-tab="rejected">Rejected</button>
+  </div>
+
+
+  <div id="jobsContainer" class="jobs-grid"></div>
+
+  <div id="emptyState" class="empty-state hidden">
+    <img src="B13-A4-PH-Job-Tracker/jobs.png" width="120">
+    <h3>No Jobs Available</h3>
+    <P>Check back soon for new job</P>
+    
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #333;
+}
+
+.navbar {
+  padding: 20px;
+  background: rgb(224, 229, 231);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.navbar h1 {
+  margin-bottom: 20px;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.dash-card {
+  background: #c99bc9;
+  padding: 15px 25px;
+  border-radius: 12px;
+  flex: 1;
+  min-width: 120px;
+  text-align: center;
+}
+
+.dash-card.interview {
+  background: #066433cb;
+}
+
+.dash-card.rejected {
+  background: #e74855;
+}
+
+.jobs-section {
+  padding: 30px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 8px 15px;
+  border: none;
+  background: #e5e7eb;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #39395a;
+  color: white;
+}
+
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.job-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.job-card h3 {
+  font-size: 18px;
+}
+
+.job-meta {
+  font-size: 14px;
+  color: #0c0505;
+}
+
+.job-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-interview {
+  background: #338a30;
+  color: white;
+}
+
+.btn-rejected {
+  background: #b92121;
+  color: white;
+}
+
+.btn-delete {
+  background: #6b7280;
+  color: white;
+}
+
+
+.empty-state {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.hidden {
+  display: none;
+}
+
+
+@media(max-width:768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+}
